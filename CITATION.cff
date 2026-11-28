@@ -1,0 +1,5 @@
+cff-version: 1.2.0
+message: "If you use these Magento sample modules, cite this repository URL."
+title: "Magento Sample Modules"
+type: software
+url: "https://github.com/PlanetCliq/sample-module-payment-gateway"
