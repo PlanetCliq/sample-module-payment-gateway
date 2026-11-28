@@ -1,0 +1,3 @@
+# Third-party notices
+
+The repository contains examples that may depend on Magento/Adobe Commerce and third-party libraries or services. Each module's included license and third-party notices remain authoritative for that module. Review bundled dependencies and assets before redistribution. No third-party endorsement is implied.

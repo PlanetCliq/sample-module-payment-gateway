@@ -1,0 +1,12 @@
+vendor/
+var/
+generated/
+pub/static/
+pub/media/
+app/etc/env.php
+*.log
+*.sql
+*.sql.gz
+.DS_Store
+.idea/
+.vscode/
